@@ -1,4 +1,8 @@
 # List acronyms that should be ignored by generateAcronyms.py.
+RECOMMENDATION
+LMC
+SMC
+Adam
 PATH
 MM
 DD

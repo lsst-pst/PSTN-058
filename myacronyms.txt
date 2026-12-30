@@ -5,3 +5,8 @@
 #
 # Example:
 #   MIA:Missing In Action
+L4:Stellar type L4
+L7:Stellar type L7
+Y1:Year 1 of LSST
+Y2:Year 2 of LSST
+Y3:Year 3 of LSST
